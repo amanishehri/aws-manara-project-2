@@ -1,4 +1,4 @@
-# Project 1: Scalable Web Application with ALB and Auto Scaling  
+Scalable Web Application with ALB and Auto Scaling  
 
 ## 📌 Project Overview  
 This project demonstrates how to deploy a **scalable, secure, and highly available web application** on AWS using **EC2 instances, Application Load Balancer (ALB), and Auto Scaling Group (ASG)**.  
@@ -115,20 +115,3 @@ echo "Hello from $(hostname)" > /var/www/html/index.html
 - Enable **CloudWatch Logs** for troubleshooting.  
 - Enable **Data encryption at rest** (EBS, RDS) and in transit (HTTPS).  
 
----
-
-## 🎯 Learning Outcomes  
-By completing this project, you will learn how to:  
-
-- Build a **scalable, fault-tolerant EC2-based web application**.  
-- Implement **high availability** with ALB and ASG.  
-- Configure **CloudWatch & SNS monitoring** for proactive alerting.  
-- Deploy applications in a **secure, cost-optimized environment**.  
-- Optionally, integrate a **database layer** with Amazon RDS.  
-
----
-
-## 📂 Project Deliverables  
-- ✅ **Solution Architecture Diagram** (`Architecture.png`)  
-- ✅ **Documentation** (`README.md`)  
-- ✅ **GitHub Repository** with project details and code/scripts  
